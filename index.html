@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- importing icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+     <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+/>
+  
+
+
+    <!--Script js-->
+    <script src="scripts.js" defer></script>
+  </head>
+  <body>
+    <div class="main-container">
+      <header class="input-container">
+        <input
+          type="text"
+          class="city-input"
+          placeholder="Search city"
+        />
+        <button class="search-button">
+          <span    class="material-symbols-outlined">search 
+          </span>
+        </button>
+      </header>
+      <section class="weather-info" style="display: none;">
+        <div class="location-data-container">
+          <div class="location">
+            <span class="material-symbols-outlined">location_on</span>
+          <h4 class="country-txt">Nepal</h4>
+          </div>
+          <h4 class="current-date-txt">Fri,07 Aug</h4>
+
+        </div>
+        <div class="time-container">
+            <span class="material-symbols-outlined">access_time</span>
+            <h5 class="current-time-txt">10:45 AM</h5>
+            </div>
+
+        <div class="weather-summary-container">
+          <img src="assets/weather/clouds.svg" alt="" class="weather-summary-img">
+          <div class="weather-summary-info"><h1 class="temp-txt">29℃</h1>
+          <h3 class="conditions-txt regular-txt">Clouds</h3>
+          </div>
+        </div>
+
+        <div class="weather-conditions-container">
+
+          <div class="condition-info">
+                <span class="material-symbols-outlined">
+                  water_drop
+                </span>
+          
+              <div class="conditions-item">
+                <h5 class="regular-txt">Humidity</h5>
+                <h5 class="humidity-value-txt">55%</h5>
+              </div>
+          </div>
+          <div class="condition-info">
+              <span class="material-symbols-outlined">
+            air
+            </span>
+        
+        
+            <div class="conditions-item">
+                <h5 class="regular-txt">Win Speed</h5>
+                <h5 class="wind-value-txt">2M/s</h5>
+            </div>
+          </div>  
+
+        </div>  
+        
+        <div class="forecast-items-container">
+          <div class="forecast-item">
+            <h5 class="forecast-item-date regular-txt">05 Aug</h5>
+            <img src="assets/weather/thunderstorm.svg" alt="" class="forecast-item-img">
+            <h5 class="forecast-item-temp regular-txt">29℃</h5>
+          </div>
+
+           <div class="forecast-item">
+            <h5 class="forecast-item-date regular-txt">05 Aug</h5>
+            <img src="assets/weather/thunderstorm.svg" alt="" class="forecast-item-img">
+            <h5 class="forecast-item-temp regular-txt">29℃</h5>
+          </div>
+           <div class="forecast-item">
+            <h5 class="forecast-item-date regular-txt">05 Aug</h5>
+            <img src="assets/weather/thunderstorm.svg" alt="" class="forecast-item-img">
+            <h5 class="forecast-item-temp regular-txt">29℃</h5>
+          </div>
+
+           <div class="forecast-item">
+            <h5 class="forecast-item-date regular-txt">05 Aug</h5>
+            <img src="assets/weather/thunderstorm.svg" alt="" class="forecast-item-img">
+            <h5 class="forecast-item-temp regular-txt">29℃</h5>
+          </div>
+
+        </div>
+
+      </section>
+
+        <section class="search-city section-message">
+        <img  src="assets/message/search-city.png" alt=""  >
+
+        <div>
+          <h1>Search City</h1>
+          <h5 class="regular-txt">Find out the weather conditions of the city </h5>
+        </div>
+
+      </section>
+
+      <section class="not-found section-message" style="display:none ;">
+        <img src="assets/message/not-found.png" alt=""  >
+
+        <div>
+          <h1>Search City</h1>
+          <h5 class="regular-txt">Find out the weather conditions of the city </h5>
+        </div>
+
+      </section>
+    </div>
+    <footer class="footer">
+      <h4>Developed by  Anil Kumar Yadav</h4>
+      <p>© 2025 Weather App. All rights reserved.</p>
+      <p>For more interesting project join us on :</p>
+      <span>
+        <a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fcodewith-aky.github.io%2Fanilyadav10%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAYnJpZBExMHRnQzNmZkJNY2U2NVQ3QwEe5c_-actjDYfXJ5XKIv9WpsDKN3Esw_iGXxFwpEHOxwlmbsHuy9X5G7ODSpA_aem_WsZGdOuV77IU27R3BlTIGA&h=AT3z-ZyK77CLjyoJ6CxYStF20oyRYIykVEN3r5C7AmwPUfHqFMowkPuPpiYYx0lbZ45wYtobITZO-Eh33jAzSCS_Bsx_osvleMLCOdVNq5LJQZBX9qUVKZfIYW4FGQi9ik23FyGsKfniKpDH3SRwlA" target="_blank" class="join-us-btn">Join Us</a>
+      </span>
+      <span>
+          <!--brand icon-->
+        
+        <a href="https://www.facebook.com/anilyadav1065"><i class="fa-brands fa-facebook"></i></a> 
+        <a href="https://www.linkedin.com/in/anilyadav__106/"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/anilyadav__106/"><i class="fa-brands fa-instagram"></i></a>
+      </span>
+    </footer>
+  </body>
+</html>
